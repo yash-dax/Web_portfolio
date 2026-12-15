@@ -218,8 +218,7 @@ This project is open source and available for personal use.
 **Yash Datar**
 
 - Website: [Your Website URL]
-- GitHub: [@GenZredeemer](https://github.com/GenZredeemer)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourusername)
+- GitHub: [@yash-dax](https://github.com/GenZredeemer)
 
 ## 🙏 Acknowledgments
 
