@@ -3,28 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Yash Datar's Personal Portfolio - Software Developer & Creative Thinker">
-    <title>Yash Datar | Portfolio</title>
-    
-    <!-- Google Fonts -->
+    <meta name="description" content="Yash Datar — Computer Engineering student at UW–Madison. Hardware, PCB design, robotics, and embedded systems.">
+    <meta name="author" content="Yash Datar">
+    <title>Yash Datar | Hardware & Robotics</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Navigation Header -->
     <header class="header" id="header">
         <nav class="nav container">
-            <a href="#" class="nav__logo">
+            <a href="#home" class="nav__logo">
                 <span class="logo-text">YD</span>
+                <span class="logo-name">Yash Datar</span>
             </a>
-            
+
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
                     <li class="nav__item">
@@ -40,6 +36,18 @@
                         </a>
                     </li>
                     <li class="nav__item">
+                        <a href="#hardware" class="nav__link">
+                            <i class="fas fa-microchip"></i>
+                            <span>Hardware</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#robotics" class="nav__link">
+                            <i class="fas fa-robot"></i>
+                            <span>Robotics</span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
                         <a href="#resume" class="nav__link">
                             <i class="fas fa-file-alt"></i>
                             <span>Resume</span>
@@ -49,12 +57,6 @@
                         <a href="#projects" class="nav__link">
                             <i class="fas fa-project-diagram"></i>
                             <span>Projects</span>
-                        </a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#hobbies" class="nav__link">
-                            <i class="fas fa-heart"></i>
-                            <span>Hobbies</span>
                         </a>
                     </li>
                     <li class="nav__item">
@@ -68,7 +70,7 @@
                     <i class="fas fa-times"></i>
                 </div>
             </div>
-            
+
             <div class="nav__toggle" id="nav-toggle">
                 <i class="fas fa-bars"></i>
             </div>
@@ -76,27 +78,27 @@
     </header>
 
     <main class="main">
-        <!-- Home Section -->
         <section class="home section" id="home">
             <div class="home__container container">
                 <div class="home__data">
                     <span class="home__greeting">Hello, I'm</span>
                     <h1 class="home__name">Yash Datar</h1>
-                    <h3 class="home__education">Developer | Creator | Innovator</h3>
+                    <h3 class="home__education">Hardware · Robotics · Embedded Systems</h3>
                     <p class="home__description">
-                        Welcome to my universe! I'm passionate about creating meaningful digital experiences 
-                        and bringing ideas to life through code.
+                        Computer Engineering student at UW–Madison. I care about the moment an idea
+                        becomes a board you can hold, a motor that actually turns, and a robot that
+                        does the job. GitHub: <strong>yash-dax</strong>.
                     </p>
                     <div class="home__buttons">
-                        <a href="#contact" class="button">
-                            <i class="fas fa-paper-plane"></i> Get In Touch
+                        <a href="#hardware" class="button">
+                            <i class="fas fa-microchip"></i> See the Hardware
                         </a>
-                        <a href="#about" class="button button__ghost">
-                            <i class="fas fa-user"></i> Learn More
+                        <a href="#contact" class="button button__ghost">
+                            <i class="fas fa-paper-plane"></i> Get In Touch
                         </a>
                     </div>
                 </div>
-                
+
                 <div class="home__img">
                     <div class="home__img-wrapper">
                         <img src="assets/images/IMG_0632.jpg" alt="Yash Datar">
@@ -104,7 +106,7 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="home__scroll">
                 <a href="#about" class="home__scroll-button">
                     <i class="fas fa-mouse"></i>
@@ -113,86 +115,88 @@
             </div>
         </section>
 
-        <!-- About Section -->
         <section class="about section" id="about">
             <div class="section__header">
                 <h2 class="section__title">About Me</h2>
-                <span class="section__subtitle">Get to know me better</span>
+                <span class="section__subtitle">Building at the edge of software and hardware</span>
             </div>
-            
+
             <div class="about__container container">
                 <div class="about__content">
                     <div class="about__info">
-                        <h3 class="about__title">Hey there! 👋</h3>
+                        <h3 class="about__title">I build things that have to work in the real world.</h3>
                         <p class="about__description">
-                            I'm Yash Datar, a passionate developer and creative problem solver. 
-                            I love building things that make a difference and exploring new technologies.
+                            I'm Yash Datar, a Computer Engineering student at the University of
+                            Wisconsin–Madison. Software matters to me, but the work that lights me up
+                            is hardware: schematics, PCB layout, motor control, and the debugging
+                            that happens when a board finally powers on.
                         </p>
                         <p class="about__description">
-                            When I'm not coding, you'll find me diving into my favorite shows like 
-                            <strong>How I Met Your Mother</strong> and <strong>Suits</strong>, or exploring 
-                            the Marvel universe. I believe in continuous learning and pushing boundaries.
+                            On Wisconsin Robotics I work on the electrical side of a Mars rover —
+                            motors, firmware, and a drone motor-controller PCB in Altium. In ECE 315
+                            I designed a smart business-card PCB that senses touch and answers with
+                            light. That is the kind of engineering I want to keep doing.
                         </p>
-                        
+
                         <div class="about__stats">
                             <div class="about__stat-box">
-                                <i class="fas fa-code"></i>
-                                <h4>Clean Code</h4>
-                                <p>Writing maintainable solutions</p>
+                                <i class="fas fa-drafting-compass"></i>
+                                <h4>PCB Design</h4>
+                                <p>Altium schematics, layout, and bring-up</p>
                             </div>
                             <div class="about__stat-box">
-                                <i class="fas fa-lightbulb"></i>
-                                <h4>Innovation</h4>
-                                <p>Creative problem solving</p>
+                                <i class="fas fa-bolt"></i>
+                                <h4>Power &amp; Motion</h4>
+                                <p>BLDC motors, drivers, and control</p>
                             </div>
                             <div class="about__stat-box">
-                                <i class="fas fa-rocket"></i>
-                                <h4>Growth</h4>
-                                <p>Continuous learning</p>
+                                <i class="fas fa-robot"></i>
+                                <h4>Robotics</h4>
+                                <p>Wisconsin Robotics electrical team</p>
                             </div>
                         </div>
                     </div>
-                    
+
                     <div class="about__skills">
-                        <h3 class="about__skills-title">Technical Skills</h3>
+                        <h3 class="about__skills-title">What I work with</h3>
                         <div class="skills__content">
                             <div class="skill">
                                 <div class="skill__header">
-                                    <i class="fab fa-html5"></i>
-                                    <span>HTML/CSS</span>
+                                    <i class="fas fa-microchip"></i>
+                                    <span>Altium / PCB Design</span>
                                 </div>
                                 <div class="skill__bar">
                                     <div class="skill__percentage" style="width: 90%"></div>
                                 </div>
                             </div>
-                            
+
                             <div class="skill">
                                 <div class="skill__header">
-                                    <i class="fab fa-js"></i>
-                                    <span>JavaScript</span>
+                                    <i class="fas fa-memory"></i>
+                                    <span>Embedded Systems &amp; Verilog</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__percentage" style="width: 82%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill">
+                                <div class="skill__header">
+                                    <i class="fab fa-python"></i>
+                                    <span>Python / Java / C-family</span>
                                 </div>
                                 <div class="skill__bar">
                                     <div class="skill__percentage" style="width: 85%"></div>
                                 </div>
                             </div>
-                            
+
                             <div class="skill">
                                 <div class="skill__header">
-                                    <i class="fab fa-python"></i>
-                                    <span>Python</span>
+                                    <i class="fab fa-js"></i>
+                                    <span>JavaScript / TypeScript</span>
                                 </div>
                                 <div class="skill__bar">
                                     <div class="skill__percentage" style="width: 80%"></div>
-                                </div>
-                            </div>
-                            
-                            <div class="skill">
-                                <div class="skill__header">
-                                    <i class="fab fa-react"></i>
-                                    <span>React</span>
-                                </div>
-                                <div class="skill__bar">
-                                    <div class="skill__percentage" style="width: 75%"></div>
                                 </div>
                             </div>
                         </div>
@@ -201,16 +205,166 @@
             </div>
         </section>
 
-        <!-- Resume Section -->
+        <section class="hardware section" id="hardware">
+            <div class="section__header">
+                <h2 class="section__title">ECE 315 Smart Business Card</h2>
+                <span class="section__subtitle">A PCB you can hand someone — and it responds</span>
+            </div>
+
+            <div class="hardware__container container">
+                <div class="hardware__intro">
+                    <p>
+                        In ECE 315, Introductory Microprocessor Laboratory, I designed and built a
+                        smart business card: a full printed circuit board in the shape of a card,
+                        with my name and contact information on the silkscreen, capacitive touch
+                        pads, and RGB LEDs. The point of the project is the whole hardware path —
+                        schematic, layout, fabrication, assembly, and firmware — packed into
+                        something small enough to carry.
+                    </p>
+                </div>
+
+                <div class="hardware__feature">
+                    <div class="hardware__copy">
+                        <h3>How the board works</h3>
+                        <ol class="hardware__steps">
+                            <li>
+                                <strong>Touch is the input.</strong>
+                                Four copper pads on the card act as capacitive sensors. A finger
+                                changes the capacitance at that pad; there is no mechanical switch.
+                            </li>
+                            <li>
+                                <strong>The sensor IC reports the event.</strong>
+                                Each pad is read by an AT42QT1010 capacitive-touch controller, which
+                                turns that analog change into a clean digital signal.
+                            </li>
+                            <li>
+                                <strong>The microcontroller decides what to do.</strong>
+                                A XIAO-2350 MCU watches the four sensor outputs and maps each pad
+                                to a lighting response in firmware.
+                            </li>
+                            <li>
+                                <strong>The LEDs answer.</strong>
+                                Four T3A33BRG serial RGB LEDs light up so the person holding the
+                                card can see that the board sensed them. Touch becomes visible
+                                feedback.
+                            </li>
+                        </ol>
+                        <div class="project__tags">
+                            <span class="tag">Altium</span>
+                            <span class="tag">PCB Design</span>
+                            <span class="tag">Capacitive Touch</span>
+                            <span class="tag">RGB LEDs</span>
+                            <span class="tag">XIAO-2350</span>
+                            <span class="tag">Firmware</span>
+                        </div>
+                    </div>
+
+                    <div class="hardware__video-card">
+                        <h3>Watch the walkthrough</h3>
+                        <p class="hardware__video-note">
+                            I am recording a short video that walks through the card, the touch
+                            pads, and the LEDs. Drop the file in as
+                            <code>assets/videos/ece315-pcb-business-card.mp4</code>
+                            and this player will pick it up.
+                        </p>
+                        <div class="video-frame">
+                            <video id="ece315-demo" controls playsinline preload="metadata" poster="assets/images/IMG_0632.jpg">
+                                <source src="assets/videos/ece315-pcb-business-card.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-placeholder" id="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                                <h4>Demo video coming soon</h4>
+                                <p>The walkthrough of how this business-card PCB works will live here.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="robotics section" id="robotics">
+            <div class="section__header">
+                <h2 class="section__title">Robotics</h2>
+                <span class="section__subtitle">Wisconsin Robotics and the hardware behind the rover</span>
+            </div>
+
+            <div class="robotics__container container">
+                <article class="robotics__lead">
+                    <p>
+                        Since September 2024 I have been a grant writer and electrical team member
+                        on Wisconsin Robotics, UW–Madison’s Mars rover team. The work is practical:
+                        pick motors that can actually move a joint, tune the controller so the arm
+                        does not oscillate, and design boards that survive current, heat, and noise.
+                    </p>
+                </article>
+
+                <div class="robotics__grid">
+                    <article class="robotics__card">
+                        <div class="robotics__icon"><i class="fas fa-cogs"></i></div>
+                        <h3>Robotic arm motors</h3>
+                        <p>
+                            I researched and shortlisted 112 brushless DC motors from RobotShop,
+                            ServoCity, and Pololu against torque (0.25–12 Nm), voltage (5–12 V),
+                            and speed (2,000–11,000 RPM) needs for a multi-joint arm.
+                        </p>
+                    </article>
+                    <article class="robotics__card">
+                        <div class="robotics__icon"><i class="fas fa-sliders-h"></i></div>
+                        <h3>ODrive motor tuning</h3>
+                        <p>
+                            I calibrated current limits, encoder resolution, and velocity gains in
+                            ODrive firmware, cutting oscillations by 35% during high-torque moves.
+                        </p>
+                    </article>
+                    <article class="robotics__card">
+                        <div class="robotics__icon"><i class="fas fa-bolt"></i></div>
+                        <h3>Drone motor-controller PCB</h3>
+                        <p>
+                            I am leading the Altium design of a high-performance drone motor
+                            controller: multi-layer power distribution, MOSFET inverter stages,
+                            gate drivers, and layout that can carry high current without cooking
+                            the board.
+                        </p>
+                    </article>
+                    <article class="robotics__card">
+                        <div class="robotics__icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>EMI-aware layout</h3>
+                        <p>
+                            Ground planes and signal isolation keep noisy motor power away from
+                            sensitive control traces, so the hardware stays reliable when the
+                            motors are actually spinning.
+                        </p>
+                    </article>
+                    <article class="robotics__card">
+                        <div class="robotics__icon"><i class="fas fa-file-signature"></i></div>
+                        <h3>Grant writing</h3>
+                        <p>
+                            I write technical grant proposals that fund electrical prototyping and
+                            lab equipment, translating engineering constraints into a case
+                            stakeholders can support.
+                        </p>
+                    </article>
+                    <article class="robotics__card">
+                        <div class="robotics__icon"><i class="fas fa-water"></i></div>
+                        <h3>Wisconsin AUV electrical</h3>
+                        <p>
+                            I also work on the electrical crew of Wisconsin AUV, the student team
+                            building an autonomous underwater vehicle — more hardware that has to
+                            keep working when the environment is unforgiving.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section class="resume section" id="resume">
             <div class="section__header">
                 <h2 class="section__title">Resume</h2>
-                <span class="section__subtitle">My professional journey</span>
+                <span class="section__subtitle">Education, electrical work, and the tools I use</span>
             </div>
-            
+
             <div class="resume__container container">
                 <div class="resume__content">
-                    <!-- Education -->
                     <div class="resume__section">
                         <h3 class="resume__section-title">
                             <i class="fas fa-graduation-cap"></i>
@@ -222,19 +376,19 @@
                                     <i class="fas fa-university"></i>
                                 </div>
                                 <div class="resume__data">
-                                    <h4>Bachelor's Degree in Computer Science</h4>
-                                    <span class="resume__organization">University Name</span>
-                                    <span class="resume__date">2020 - 2024</span>
+                                    <h4>B.S. Computer Engineering</h4>
+                                    <span class="resume__organization">University of Wisconsin–Madison</span>
+                                    <span class="resume__date">Expected May 2028</span>
                                     <p class="resume__description">
-                                        Focused on software development, algorithms, and data structures.
-                                        Participated in various coding competitions and hackathons.
+                                        Coursework includes assembly language (ECE 252), digital
+                                        system fundamentals in Verilog, programming and data
+                                        structures in Java, discrete mathematics, and linear algebra.
                                     </p>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    
-                    <!-- Experience -->
+
                     <div class="resume__section">
                         <h3 class="resume__section-title">
                             <i class="fas fa-briefcase"></i>
@@ -243,64 +397,69 @@
                         <div class="resume__items">
                             <div class="resume__item">
                                 <div class="resume__icon">
-                                    <i class="fas fa-laptop-code"></i>
+                                    <i class="fas fa-robot"></i>
                                 </div>
                                 <div class="resume__data">
-                                    <h4>Software Developer</h4>
-                                    <span class="resume__organization">Company Name</span>
-                                    <span class="resume__date">2024 - Present</span>
+                                    <h4>Grant Writer, Electrical Team Member</h4>
+                                    <span class="resume__organization">Wisconsin Robotics · Madison, WI</span>
+                                    <span class="resume__date">September 2024 – Present</span>
                                     <p class="resume__description">
-                                        Developing web applications and implementing new features.
-                                        Collaborating with cross-functional teams to deliver quality solutions.
+                                        Motor selection for a multi-joint robotic arm, ODrive
+                                        calibration, and lead PCB design of a drone motor controller
+                                        in Altium, including power stages and EMI-aware layout.
                                     </p>
                                 </div>
                             </div>
-                            
+
                             <div class="resume__item">
                                 <div class="resume__icon">
-                                    <i class="fas fa-code"></i>
+                                    <i class="fas fa-laptop-code"></i>
                                 </div>
                                 <div class="resume__data">
-                                    <h4>Intern Developer</h4>
-                                    <span class="resume__organization">Tech Company</span>
-                                    <span class="resume__date">2023 - 2024</span>
+                                    <h4>Web Application Developer Intern</h4>
+                                    <span class="resume__organization">Findr AI · Madrid, Spain</span>
+                                    <span class="resume__date">June 2025 – August 2025</span>
                                     <p class="resume__description">
-                                        Assisted in building responsive web interfaces and fixing bugs.
-                                        Learned industry best practices and agile methodologies.
+                                        Built dashboards, backend pipelines, and REST APIs, and
+                                        used A/B testing to guide product changes with engineering
+                                        and product teams.
                                     </p>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    
-                    <!-- Certifications -->
+
                     <div class="resume__section">
                         <h3 class="resume__section-title">
                             <i class="fas fa-certificate"></i>
-                            Certifications
+                            Skills &amp; Certifications
                         </h3>
                         <div class="resume__certifications">
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
-                                <span>Full Stack Web Development</span>
+                                <span>Altium Designer and PCB design</span>
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
-                                <span>JavaScript Algorithms & Data Structures</span>
+                                <span>Verilog, assembly, and embedded bring-up</span>
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
-                                <span>Responsive Web Design</span>
+                                <span>Python, Java, JavaScript, TypeScript, SQL</span>
+                            </div>
+                            <div class="cert__item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Introduction to Data Analytics, LinkedIn Learning</span>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="resume__download">
                     <div class="download__card">
                         <i class="fas fa-file-download"></i>
                         <h4>Download My Resume</h4>
-                        <p>Get a detailed PDF version of my resume</p>
+                        <p>PDF with coursework, robotics work, and projects</p>
                         <a href="assets/resume.pdf" class="button" download>
                             <i class="fas fa-download"></i> Download PDF
                         </a>
@@ -309,86 +468,93 @@
             </div>
         </section>
 
-        <!-- Projects Section -->
         <section class="projects section" id="projects">
             <div class="section__header">
                 <h2 class="section__title">Projects</h2>
-                <span class="section__subtitle">Things I've built</span>
+                <span class="section__subtitle">Hardware first, with software that supports it</span>
             </div>
-            
+
             <div class="projects__container container">
                 <div class="project__card">
                     <div class="project__img">
-                        <i class="fas fa-globe project__icon"></i>
+                        <i class="fas fa-id-card project__icon"></i>
                     </div>
                     <div class="project__content">
-                        <h3 class="project__title">Personal Portfolio</h3>
+                        <h3 class="project__title">ECE 315 Smart Business Card</h3>
                         <p class="project__description">
-                            A modern, responsive portfolio website showcasing my work and skills.
-                            Built with HTML, CSS, and JavaScript.
+                            Custom PCB business card with capacitive touch pads, a XIAO-2350 MCU,
+                            and RGB LEDs. Designed from schematic through firmware.
                         </p>
                         <div class="project__tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">JavaScript</span>
+                            <span class="tag">PCB</span>
+                            <span class="tag">Altium</span>
+                            <span class="tag">Embedded</span>
                         </div>
                         <div class="project__links">
-                            <a href="#" class="project__link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                            <a href="#" class="project__link">
-                                <i class="fab fa-github"></i> Code
+                            <a href="#hardware" class="project__link">
+                                <i class="fas fa-play"></i> How it works
                             </a>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="project__card">
                     <div class="project__img">
-                        <i class="fas fa-shopping-cart project__icon"></i>
+                        <i class="fas fa-fan project__icon"></i>
                     </div>
                     <div class="project__content">
-                        <h3 class="project__title">E-Commerce Platform</h3>
+                        <h3 class="project__title">Drone Motor Controller</h3>
                         <p class="project__description">
-                            A full-featured e-commerce website with cart functionality,
-                            product filtering, and checkout process.
+                            Wisconsin Robotics PCB for high-current BLDC drive: inverter stages,
+                            gate drivers, and layout built for thermal and EMI reality.
                         </p>
                         <div class="project__tags">
-                            <span class="tag">React</span>
-                            <span class="tag">Node.js</span>
-                            <span class="tag">MongoDB</span>
+                            <span class="tag">Altium</span>
+                            <span class="tag">Power Electronics</span>
+                            <span class="tag">BLDC</span>
                         </div>
                         <div class="project__links">
-                            <a href="#" class="project__link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                            <a href="#" class="project__link">
-                                <i class="fab fa-github"></i> Code
+                            <a href="#robotics" class="project__link">
+                                <i class="fas fa-robot"></i> Robotics work
                             </a>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="project__card">
                     <div class="project__img">
-                        <i class="fas fa-robot project__icon"></i>
+                        <i class="fas fa-hand-paper project__icon"></i>
                     </div>
                     <div class="project__content">
-                        <h3 class="project__title">AI Chatbot</h3>
+                        <h3 class="project__title">Gesture Music Control</h3>
                         <p class="project__description">
-                            An intelligent chatbot using natural language processing
-                            to provide automated customer support.
+                            Real-time hand-gesture control of system audio using Python, NumPy,
+                            and OpenCV, with about 90% accuracy on volume adjustments.
                         </p>
                         <div class="project__tags">
                             <span class="tag">Python</span>
-                            <span class="tag">TensorFlow</span>
-                            <span class="tag">Flask</span>
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">Audio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project__card">
+                    <div class="project__img">
+                        <i class="fas fa-headphones project__icon"></i>
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">Ear Audio Teleprompter</h3>
+                        <p class="project__description">
+                            A speaking aid that takes audio and visual input, analyzes speech, and
+                            feeds prompts back through an earpiece.
+                        </p>
+                        <div class="project__tags">
+                            <span class="tag">Audio</span>
+                            <span class="tag">Human-computer interaction</span>
                         </div>
                         <div class="project__links">
-                            <a href="#" class="project__link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                            <a href="#" class="project__link">
+                            <a href="https://github.com/yash-dax/Ear_Audio_Teleprompter" target="_blank" rel="noopener noreferrer" class="project__link">
                                 <i class="fab fa-github"></i> Code
                             </a>
                         </div>
@@ -397,13 +563,12 @@
             </div>
         </section>
 
-        <!-- Hobbies Section -->
         <section class="hobbies section" id="hobbies">
             <div class="section__header">
-                <h2 class="section__title">Hobbies & Interests</h2>
-                <span class="section__subtitle">What I love beyond coding</span>
+                <h2 class="section__title">Off the Bench</h2>
+                <span class="section__subtitle">The rest of what keeps me curious</span>
             </div>
-            
+
             <div class="hobbies__container container">
                 <div class="hobby__card">
                     <div class="hobby__icon">
@@ -412,83 +577,48 @@
                     <h3 class="hobby__title">TV Shows</h3>
                     <p class="hobby__description">
                         Big fan of <strong>How I Met Your Mother</strong> and <strong>Suits</strong>.
-                        Love the storytelling and character development!
                     </p>
                 </div>
-                
+
                 <div class="hobby__card">
                     <div class="hobby__icon">
                         <i class="fas fa-mask"></i>
                     </div>
                     <h3 class="hobby__title">Marvel Universe</h3>
                     <p class="hobby__description">
-                        Avid Marvel fan! From comics to movies, I enjoy exploring
-                        the interconnected stories and characters.
+                        Comics and movies — interconnected stories, same way a good system is more
+                        than one board.
                     </p>
                 </div>
-                
+
                 <div class="hobby__card">
                     <div class="hobby__icon">
-                        <i class="fas fa-book"></i>
+                        <i class="fas fa-tools"></i>
                     </div>
-                    <h3 class="hobby__title">Reading</h3>
+                    <h3 class="hobby__title">Hardware nights</h3>
                     <p class="hobby__description">
-                        Love reading tech blogs, sci-fi novels, and staying updated
-                        with the latest industry trends.
-                    </p>
-                </div>
-                
-                <div class="hobby__card">
-                    <div class="hobby__icon">
-                        <i class="fas fa-gamepad"></i>
-                    </div>
-                    <h3 class="hobby__title">Gaming</h3>
-                    <p class="hobby__description">
-                        Enjoy strategy and adventure games. Gaming helps me
-                        relax and think creatively.
-                    </p>
-                </div>
-                
-                <div class="hobby__card">
-                    <div class="hobby__icon">
-                        <i class="fas fa-music"></i>
-                    </div>
-                    <h3 class="hobby__title">Music</h3>
-                    <p class="hobby__description">
-                        Music is my coding companion. Love discovering new artists
-                        and different genres.
-                    </p>
-                </div>
-                
-                <div class="hobby__card">
-                    <div class="hobby__icon">
-                        <i class="fas fa-plane"></i>
-                    </div>
-                    <h3 class="hobby__title">Travel</h3>
-                    <p class="hobby__description">
-                        Passionate about exploring new places, cultures, and
-                        trying different cuisines.
+                        Lab time, rover builds, and the satisfaction of a board that finally does
+                        what the schematic promised.
                     </p>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
         <section class="contact section" id="contact">
             <div class="section__header">
                 <h2 class="section__title">Get In Touch</h2>
-                <span class="section__subtitle">Let's connect and create something amazing</span>
+                <span class="section__subtitle">Hardware, robotics, or a board that needs to exist</span>
             </div>
-            
+
             <div class="contact__container container">
                 <div class="contact__content">
                     <div class="contact__info">
-                        <h3 class="contact__title">Let's talk about everything!</h3>
+                        <h3 class="contact__title">Let’s talk hardware.</h3>
                         <p class="contact__description">
-                            Have a project in mind? Want to collaborate? Or just want to say hi?
-                            I'd love to hear from you! Drop me a message and I'll get back to you as soon as possible.
+                            If you want to talk PCB design, robotics, embedded systems, or a
+                            collaboration, send a note. I read everything that comes in.
                         </p>
-                        
+
                         <div class="contact__details">
                             <div class="contact__detail">
                                 <i class="fas fa-envelope"></i>
@@ -497,7 +627,7 @@
                                     <a href="mailto:ydatar@wisc.edu">ydatar@wisc.edu</a>
                                 </div>
                             </div>
-                            
+
                             <div class="contact__detail">
                                 <i class="fas fa-phone"></i>
                                 <div>
@@ -505,7 +635,7 @@
                                     <a href="tel:+16088670730">+1 (608) 867-0730</a>
                                 </div>
                             </div>
-                            
+
                             <div class="contact__detail">
                                 <i class="fas fa-map-marker-alt"></i>
                                 <div>
@@ -514,50 +644,41 @@
                                 </div>
                             </div>
                         </div>
-                        
+
                         <div class="contact__social">
-                            <h4>Follow Me</h4>
+                            <h4>Find me</h4>
                             <div class="social__links">
-                                <a href="https://github.com/GenZredeemer" target="_blank" class="social__link">
+                                <a href="https://github.com/yash-dax" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="GitHub yash-dax">
                                     <i class="fab fa-github"></i>
                                 </a>
-                                <a href="https://linkedin.com/in/yourusername" target="_blank" class="social__link">
-                                    <i class="fab fa-linkedin"></i>
-                                </a>
-                                <a href="https://twitter.com/yourusername" target="_blank" class="social__link">
-                                    <i class="fab fa-twitter"></i>
-                                </a>
-                                <a href="https://instagram.com/itsmeyash1105" target="_blank" class="social__link">
+                                <a href="https://instagram.com/itsmeyash1105" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="Instagram">
                                     <i class="fab fa-instagram"></i>
-                                </a>
-                                <a href="https://codepen.io/yourusername" target="_blank" class="social__link">
-                                    <i class="fab fa-codepen"></i>
                                 </a>
                             </div>
                         </div>
                     </div>
-                    
+
                     <form class="contact__form" id="contact-form">
                         <div class="form__group">
                             <input type="text" class="form__input" placeholder=" " id="name" required>
                             <label for="name" class="form__label">Your Name</label>
                         </div>
-                        
+
                         <div class="form__group">
                             <input type="email" class="form__input" placeholder=" " id="email" required>
                             <label for="email" class="form__label">Your Email</label>
                         </div>
-                        
+
                         <div class="form__group">
                             <input type="text" class="form__input" placeholder=" " id="subject" required>
                             <label for="subject" class="form__label">Subject</label>
                         </div>
-                        
+
                         <div class="form__group">
                             <textarea class="form__input form__textarea" placeholder=" " id="message" required></textarea>
                             <label for="message" class="form__label">Message</label>
                         </div>
-                        
+
                         <button type="submit" class="button button__block">
                             <i class="fas fa-paper-plane"></i> Send Message
                         </button>
@@ -567,44 +688,39 @@
         </section>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="footer__container container">
             <h3 class="footer__title">Yash Datar</h3>
-            <p class="footer__description">Developer | Creator | Innovator</p>
-            
+            <p class="footer__description">Hardware · Robotics · Embedded Systems</p>
+
             <ul class="footer__links">
                 <li><a href="#home" class="footer__link">Home</a></li>
-                <li><a href="#about" class="footer__link">About</a></li>
+                <li><a href="#hardware" class="footer__link">Hardware</a></li>
+                <li><a href="#robotics" class="footer__link">Robotics</a></li>
                 <li><a href="#resume" class="footer__link">Resume</a></li>
                 <li><a href="#projects" class="footer__link">Projects</a></li>
                 <li><a href="#contact" class="footer__link">Contact</a></li>
             </ul>
-            
+
             <div class="footer__social">
-                <a href="https://github.com/GenZredeemer" target="_blank" class="footer__social-link">
+                <a href="https://github.com/yash-dax" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GitHub yash-dax">
                     <i class="fab fa-github"></i>
                 </a>
-                <a href="https://linkedin.com/in/yourusername" target="_blank" class="footer__social-link">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://twitter.com/yourusername" target="_blank" class="footer__social-link">
-                    <i class="fab fa-twitter"></i>
+                <a href="https://instagram.com/itsmeyash1105" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
                 </a>
             </div>
-            
+
             <p class="footer__copy">
-                &copy; 2026 Yash Datar. All rights reserved. Made with <i class="fas fa-heart"></i>
+                &copy; 2026 Yash Datar. Built for the work that has to power on.
             </p>
         </div>
     </footer>
 
-    <!-- Scroll To Top Button -->
     <a href="#" class="scroll-top" id="scroll-top">
         <i class="fas fa-arrow-up"></i>
     </a>
 
-    <!-- JavaScript -->
     <script src="js/main.js"></script>
 </body>
 </html>

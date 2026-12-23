@@ -62,10 +62,13 @@ function scrollActive() {
         const sectionTop = current.offsetTop - 100;
         const sectionId = current.getAttribute('id');
 
+        const navLink = document.querySelector('.nav__link[href*=' + sectionId + ']');
+        if (!navLink) return;
+
         if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            document.querySelector('.nav__link[href*=' + sectionId + ']').classList.add('active-link');
+            navLink.classList.add('active-link');
         } else {
-            document.querySelector('.nav__link[href*=' + sectionId + ']').classList.remove('active-link');
+            navLink.classList.remove('active-link');
         }
     });
 }
@@ -106,7 +109,7 @@ if (typeof ScrollReveal !== 'undefined') {
 
     // Observe elements
     const elementsToAnimate = document.querySelectorAll(
-        '.section__header, .about__stat-box, .resume__item, .project__card, .hobby__card, .contact__detail'
+        '.section__header, .about__stat-box, .resume__item, .project__card, .hobby__card, .contact__detail, .robotics__card, .hardware__steps li'
     );
 
     elementsToAnimate.forEach(el => {
@@ -192,7 +195,7 @@ if (contactForm) {
         // Simple form validation
         if (name && email && subject && message) {
             // Create mailto link
-            const mailtoLink = `mailto:yash.datar@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
+            const mailtoLink = `mailto:ydatar@wisc.edu?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
             
             // Open email client
             window.location.href = mailtoLink;
@@ -407,9 +410,9 @@ fadeElements.forEach(el => {
 });
 
 /*==================== CONSOLE MESSAGE ====================*/
-console.log('%c👋 Welcome to Yash Datar\'s Portfolio!', 'color: #667eea; font-size: 20px; font-weight: bold;');
-console.log('%c🚀 Built with HTML, CSS, and JavaScript', 'color: #764ba2; font-size: 14px;');
-console.log('%c💼 Looking for opportunities? Let\'s connect!', 'color: #f093fb; font-size: 14px;');
+console.log('%cYash Datar · Hardware & Robotics', 'color: #d08a3c; font-size: 20px; font-weight: bold;');
+console.log('%cGitHub: yash-dax', 'color: #3ecfcf; font-size: 14px;');
+console.log('%cLooking for hardware and robotics collaborations.', 'color: #8c4a1f; font-size: 14px;');
 
 /*==================== PREVENT RIGHT CLICK ON IMAGES (Optional) ====================*/
 // Uncomment if you want to protect images
@@ -458,6 +461,30 @@ window.addEventListener('scroll', debounce(() => {
     scrollUp();
     scrollActive();
 }, 10));
+
+/*==================== ECE 315 DEMO VIDEO ====================*/
+const demoVideo = document.getElementById('ece315-demo');
+const videoFrame = document.querySelector('.video-frame');
+
+if (demoVideo && videoFrame) {
+    const showVideo = () => {
+        if (demoVideo.videoWidth > 0) {
+            videoFrame.classList.add('has-video');
+        }
+    };
+
+    demoVideo.addEventListener('loadedmetadata', showVideo);
+    demoVideo.addEventListener('error', () => {
+        videoFrame.classList.remove('has-video');
+    });
+
+    const source = demoVideo.querySelector('source');
+    if (source) {
+        source.addEventListener('error', () => {
+            videoFrame.classList.remove('has-video');
+        });
+    }
+}
 
 /*==================== EXPORT FOR MODULE USE ====================*/
 if (typeof module !== 'undefined' && module.exports) {
