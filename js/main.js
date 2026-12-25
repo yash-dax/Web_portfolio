@@ -109,7 +109,7 @@ if (typeof ScrollReveal !== 'undefined') {
 
     // Observe elements
     const elementsToAnimate = document.querySelectorAll(
-        '.section__header, .about__stat-box, .resume__item, .project__card, .hobby__card, .contact__detail, .robotics__card, .hardware__steps li'
+        '.section__header, .about__stat-box, .resume__item, .project__card, .hobby__card, .contact__detail, .robotics__card, .software__card, .hardware__steps li'
     );
 
     elementsToAnimate.forEach(el => {
@@ -474,6 +474,10 @@ if (demoVideo && videoFrame) {
     };
 
     demoVideo.addEventListener('loadedmetadata', showVideo);
+    demoVideo.addEventListener('loadeddata', showVideo);
+    if (demoVideo.readyState >= 1) {
+        showVideo();
+    }
     demoVideo.addEventListener('error', () => {
         videoFrame.classList.remove('has-video');
     });

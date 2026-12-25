@@ -1,0 +1,7 @@
+assets/videos/*.mov
+assets/videos/*.MOV
+assets/images/IMG_4186.JPG
+assets/images/profile-full.jpg
+assets/starkhacks_images/IMG_3316.JPG
+.DS_Store
+.cursor
