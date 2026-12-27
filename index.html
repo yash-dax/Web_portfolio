@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css?v=outcome-top">
+    <link rel="stylesheet" href="css/styles.css?v=c-firmware">
 </head>
 <body>
     <header class="header" id="header">
@@ -214,7 +214,7 @@
                         smart business card: a full printed circuit board in the shape of a card,
                         with my name and contact information on the silkscreen, capacitive touch
                         pads, and RGB LEDs. The point of the project is the whole hardware path,
-                        from schematic and layout to fabrication, assembly, and firmware, packed
+                        from schematic and layout to fabrication, assembly, and C programming firmware, packed
                         into something small enough to carry.
                     </p>
                 </div>
@@ -236,7 +236,7 @@
                             <li>
                                 <strong>The microcontroller decides what to do.</strong>
                                 A XIAO-2350 MCU watches the four sensor outputs and maps each pad
-                                to a lighting response in firmware.
+                                to a lighting response in C programming firmware.
                             </li>
                             <li>
                                 <strong>The LEDs answer.</strong>
@@ -258,7 +258,7 @@
                             <span class="tag">Capacitive Touch</span>
                             <span class="tag">RGB LEDs</span>
                             <span class="tag">XIAO-2350</span>
-                            <span class="tag">Firmware</span>
+                            <span class="tag">C programming firmware</span>
                             <span class="tag">Simon Game</span>
                         </div>
                     </div>
@@ -431,7 +431,7 @@
                             </li>
                             <li>
                                 <strong>The board decides if the voice is clear enough.</strong>
-                                Firmware and a Python plot watch the loudness envelope. If the
+                                C firmware on the ESP32 and a Python plot watch the loudness envelope. If the
                                 speaker is too quiet, the LCD asks them to speak up and the LEDs
                                 flag the low confidence reading.
                             </li>
@@ -487,9 +487,9 @@
                     <p>
                         This is one of my first hardware projects, but nonetheless something I am
                         very proud of, and it became my very first entry into PCB designing,
-                        soldering, and firmware. I built a custom mouse on a protoboard with an
+                        soldering, and C programming firmware. I built a custom mouse on a protoboard with an
                         ESP32-S3, a PMW3610 optical sensor, and two switches, using minimal
-                        soldering, then wrote firmware so a computer treats it like a normal mouse.
+                        soldering, then wrote C programming firmware so a computer treats it like a normal mouse.
                     </p>
                 </div>
 
@@ -509,7 +509,7 @@
                             </li>
                             <li>
                                 <strong>The ESP32-S3 talks to the computer.</strong>
-                                Firmware on the ESP32-S3 reads the sensor and the switches, then
+                                C programming firmware on the ESP32-S3 reads the sensor and the switches, then
                                 sends USB mouse reports so the laptop moves the cursor and
                                 registers clicks.
                             </li>
@@ -517,7 +517,7 @@
                                 <strong>The whole build lives on a protoboard.</strong>
                                 This first version is a hand wired protoboard with minimal
                                 soldering. It is the project that pulled me into PCB design,
-                                soldering, and embedded firmware.
+                                soldering, and C programming firmware.
                             </li>
                         </ol>
                         <div class="project__tags">
@@ -525,7 +525,7 @@
                             <span class="tag">PMW3610</span>
                             <span class="tag">USB HID</span>
                             <span class="tag">Protoboard</span>
-                            <span class="tag">Firmware</span>
+                            <span class="tag">C programming firmware</span>
                             <span class="tag">Soldering</span>
                         </div>
                     </div>
@@ -554,7 +554,7 @@
         <section class="robotics section" id="robotics">
             <div class="section__header">
                 <h2 class="section__title">Robotics</h2>
-                <span class="section__subtitle">Latest electrical, firmware, and power work on the rover</span>
+                <span class="section__subtitle">Latest electrical, C firmware, and power work on the rover</span>
             </div>
 
             <div class="robotics__container container">
@@ -566,7 +566,7 @@
                     <p>
                         I am a former grant writer and a current senior electrical member on
                         Wisconsin Robotics, the UW Madison Mars rover team. The current work is
-                        power, sensing, and firmware: boards that keep the Jetson and Raspberry Pi
+                        power, sensing, and C firmware: boards that keep the Jetson and Raspberry Pi
                         alive, telemetry the rover can trust, and a battery switch that does not
                         force a reboot.
                     </p>
@@ -643,10 +643,10 @@
                     </article>
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-wave-square"></i></div>
-                        <h3>Methane sensor ADC firmware</h3>
+                        <h3>Methane sensor ADC C firmware</h3>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
-                            This firmware turns a custom methane sensor voltage into a scaled reading the rover can use for environmental sampling.
+                            This C firmware turns a custom methane sensor voltage into a scaled reading the rover can use for environmental sampling.
                         </p>
                         <p>
                             I wrote embedded C firmware for an Arduino Pro Micro ADC path,
@@ -786,10 +786,10 @@
                                 <div class="resume__data">
                                     <h4>Grant Writer, Electrical Team Member</h4>
                                     <span class="resume__organization">Wisconsin Robotics, Madison, WI</span>
-                                    <span class="resume__date">Hardware / firmware</span>
+                                    <span class="resume__date">Hardware / C firmware</span>
                                     <p class="resume__description">
                                         Logic PDB schematics with STM32 battery telemetry, Jetson and
-                                        Raspberry Pi PCB assembly, methane sensor ADC firmware, and a
+                                        Raspberry Pi PCB assembly, methane sensor ADC C firmware, and a
                                         dual battery management switch.
                                     </p>
                                 </div>
@@ -887,7 +887,7 @@
                 <div class="resume__download">
                     <div class="download__card">
                         <h4>Hardware Resume</h4>
-                        <p>Robotics, PCB design, FPGA, and embedded firmware</p>
+                        <p>Robotics, PCB design, FPGA, and embedded C firmware</p>
                         <div class="download__actions">
                             <a href="assets/Yash_Datar_Hardware_Resume.pdf" class="resume__btn resume__btn--view" target="_blank" rel="noopener noreferrer">
                                 View PDF
@@ -932,7 +932,7 @@
                         </p>
                         <p class="project__description">
                             Custom PCB business card with capacitive touch pads, a XIAO-2350 MCU,
-                            and RGB LEDs. Designed from schematic through firmware.
+                            and RGB LEDs. Designed from schematic through C programming firmware.
                         </p>
                         <div class="project__tags">
                             <span class="tag">PCB</span>
@@ -1042,7 +1042,7 @@
                         <div class="project__tags">
                             <span class="tag">ESP32-S3</span>
                             <span class="tag">PMW3610</span>
-                            <span class="tag">Firmware</span>
+                            <span class="tag">C programming firmware</span>
                         </div>
                         <div class="project__links">
                             <a href="#custom-mouse" class="project__link">Project details</a>
@@ -1061,7 +1061,7 @@
                             The FreeRTOS card game showed how concurrent tasks, I2C and SPI, and saved state keep an embedded device responsive under real-time constraints.
                         </p>
                         <p class="project__description">
-                            ECE 353 real time firmware on PSoC 6: concurrent tasks, I2C/SPI,
+                            ECE 353 real time C firmware on PSoC 6: concurrent tasks, I2C/SPI,
                             EEPROM state persistence, and button debouncing.
                         </p>
                         <div class="project__tags">
