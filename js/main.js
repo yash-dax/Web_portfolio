@@ -462,11 +462,11 @@ window.addEventListener('scroll', debounce(() => {
     scrollActive();
 }, 10));
 
-/*==================== ECE 315 DEMO VIDEO ====================*/
-const demoVideo = document.getElementById('ece315-demo');
-const videoFrame = document.querySelector('.video-frame');
+/*==================== HARDWARE DEMO VIDEOS ====================*/
+document.querySelectorAll('.video-frame').forEach((videoFrame) => {
+    const demoVideo = videoFrame.querySelector('video');
+    if (!demoVideo) return;
 
-if (demoVideo && videoFrame) {
     const showVideo = () => {
         if (demoVideo.videoWidth > 0) {
             videoFrame.classList.add('has-video');
@@ -488,7 +488,7 @@ if (demoVideo && videoFrame) {
             videoFrame.classList.remove('has-video');
         });
     }
-}
+});
 
 /*==================== EXPORT FOR MODULE USE ====================*/
 if (typeof module !== 'undefined' && module.exports) {

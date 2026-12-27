@@ -446,6 +446,81 @@
             </div>
         </section>
 
+        <section class="hardware section" id="custom-mouse">
+            <div class="section__header">
+                <h2 class="section__title">Custom Protoboard Mouse</h2>
+                <span class="section__subtitle">ESP32-S3, a PMW3610 sensor, and two switches acting as a real mouse</span>
+            </div>
+
+            <div class="hardware__container container">
+                <div class="hardware__intro">
+                    <p>
+                        This is one of my first hardware projects, but nonetheless something I am
+                        very proud of, and it became my very first entry into PCB designing,
+                        soldering, and firmware. I built a custom mouse on a protoboard with an
+                        ESP32-S3, a PMW3610 optical sensor, and two switches, using minimal
+                        soldering, then wrote firmware so a computer treats it like a normal mouse.
+                    </p>
+                </div>
+
+                <div class="hardware__feature">
+                    <div class="hardware__copy">
+                        <h3>How the mouse works</h3>
+                        <ol class="hardware__steps">
+                            <li>
+                                <strong>The sensor tracks motion.</strong>
+                                A PMW3610 optical sensor watches the surface under the board and
+                                reports movement as the mouse slides across the desk.
+                            </li>
+                            <li>
+                                <strong>Two switches are the buttons.</strong>
+                                One microswitch is left click and the other is right click, so the
+                                prototype can open apps and bring up a context menu.
+                            </li>
+                            <li>
+                                <strong>The ESP32-S3 talks to the computer.</strong>
+                                Firmware on the ESP32-S3 reads the sensor and the switches, then
+                                sends USB mouse reports so the laptop moves the cursor and
+                                registers clicks.
+                            </li>
+                            <li>
+                                <strong>The whole build lives on a protoboard.</strong>
+                                This first version is a hand wired protoboard with minimal
+                                soldering. It is the project that pulled me into PCB design,
+                                soldering, and embedded firmware.
+                            </li>
+                        </ol>
+                        <div class="project__tags">
+                            <span class="tag">ESP32-S3</span>
+                            <span class="tag">PMW3610</span>
+                            <span class="tag">USB HID</span>
+                            <span class="tag">Protoboard</span>
+                            <span class="tag">Firmware</span>
+                            <span class="tag">Soldering</span>
+                        </div>
+                    </div>
+
+                    <div class="hardware__video-card">
+                        <h3>Watch the demo</h3>
+                        <p class="hardware__video-note">
+                            Moving the sensor moves the cursor, and the two switches act as left
+                            and right click on the laptop.
+                        </p>
+                        <div class="video-frame video-frame--four-three">
+                            <video id="custom-mouse-demo" controls playsinline preload="metadata" poster="assets/images/custom-mouse-poster.jpg">
+                                <source src="assets/videos/Custom_mouse.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                                <h4>Demo video coming soon</h4>
+                                <p>The walkthrough of the custom protoboard mouse will live here.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="robotics section" id="robotics">
             <div class="section__header">
                 <h2 class="section__title">Robotics</h2>
@@ -829,6 +904,27 @@
                         <div class="project__links">
                             <a href="#starkhacks" class="project__link">Project details</a>
                             <a href="https://github.com/yash-dax/Ear_Audio_Teleprompter" target="_blank" rel="noopener noreferrer" class="project__link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project__card">
+                    <div class="project__img">
+                        <img src="assets/images/custom-mouse-poster.jpg" alt="Custom protoboard mouse with ESP32-S3 and PMW3610 sensor controlling a laptop cursor">
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">Custom Protoboard Mouse</h3>
+                        <p class="project__description">
+                            First hardware build: an ESP32-S3, PMW3610 optical sensor, and two
+                            switches on a protoboard, acting as a USB mouse.
+                        </p>
+                        <div class="project__tags">
+                            <span class="tag">ESP32-S3</span>
+                            <span class="tag">PMW3610</span>
+                            <span class="tag">Firmware</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="#custom-mouse" class="project__link">Project details</a>
                         </div>
                     </div>
                 </div>
