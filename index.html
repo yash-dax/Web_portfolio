@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=outcome-top">
 </head>
 <body>
     <header class="header" id="header">
@@ -205,6 +205,10 @@
 
             <div class="hardware__container container">
                 <div class="hardware__intro">
+                    <p class="project__outcome">
+                        <strong>Outcome:</strong>
+                        This project deepened my PCB design work around copper polygons, board layers, and orthogonal routing, which keeps traces cleaner and easier to manufacture.
+                    </p>
                     <p>
                         In ECE 315, Introductory Microprocessor Laboratory, I designed and built a
                         smart business card: a full printed circuit board in the shape of a card,
@@ -257,10 +261,6 @@
                             <span class="tag">Firmware</span>
                             <span class="tag">Simon Game</span>
                         </div>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            This project deepened my PCB design work around copper polygons, board layers, and orthogonal routing, which keeps traces cleaner and easier to manufacture.
-                        </p>
                     </div>
 
                     <div class="hardware__video-card">
@@ -291,6 +291,10 @@
 
             <div class="hardware__container container">
                 <div class="hardware__intro">
+                    <p class="project__outcome">
+                        <strong>Outcome:</strong>
+                        The same sensing and heading-control ideas apply to floor-mapping robots that detect obstacles and change direction to keep covering a space.
+                    </p>
                     <p>
                         In ECE 551, Digital System Design and Synthesis, I worked on an autonomous
                         maze solving robot in SystemVerilog. The design brings together FSM
@@ -332,10 +336,6 @@
                                 <i class="fab fa-github"></i> GitHub
                             </a>
                         </div>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            The same sensing and heading-control ideas apply to floor-mapping robots that detect obstacles and change direction to keep covering a space.
-                        </p>
                     </div>
                 </div>
             </div>
@@ -349,6 +349,10 @@
 
             <div class="hardware__container container">
                 <div class="hardware__intro">
+                    <p class="project__outcome">
+                        <strong>Outcome:</strong>
+                        Building this pipelined RISC-V core showed how hazard handling, caching, and prefetching turn architecture choices into measurable processor performance.
+                    </p>
                     <p>
                         In ECE 552, Introduction to Computer Architecture, I implemented RISC-V
                         processors on FPGA. The work moved from single cycle and multicycle designs
@@ -391,10 +395,6 @@
                                 <i class="fab fa-github"></i> GitHub
                             </a>
                         </div>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            Building this pipelined RISC-V core showed how hazard handling, caching, and prefetching turn architecture choices into measurable processor performance.
-                        </p>
                     </div>
                 </div>
             </div>
@@ -408,6 +408,10 @@
 
             <div class="hardware__container container">
                 <div class="hardware__intro">
+                    <p class="project__outcome">
+                        <strong>Outcome:</strong>
+                        I built this teleprompter to help speakers manage nerves and practice public speaking with discreet audio cues, so they can stay with their message without the fear of losing a line.
+                    </p>
                     <p>
                         At StarkHacks, the hardware hackathon at Purdue, I built an ear audio
                         teleprompter on a breadboard. The system takes audio and visual input,
@@ -450,10 +454,6 @@
                                 <i class="fab fa-github"></i> GitHub
                             </a>
                         </div>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            I built this teleprompter to help speakers manage nerves and practice public speaking with discreet audio cues, so they can stay with their message without the fear of losing a line.
-                        </p>
                     </div>
 
                     <div class="hardware__gallery-card">
@@ -480,6 +480,10 @@
 
             <div class="hardware__container container">
                 <div class="hardware__intro">
+                    <p class="project__outcome">
+                        <strong>Outcome:</strong>
+                        Taking apart a Logitech mouse showed me how a production optical sensor works, and I used that knowledge to build a working HID device that can grow into a more useful custom input tool, such as an accessibility pointer.
+                    </p>
                     <p>
                         This is one of my first hardware projects, but nonetheless something I am
                         very proud of, and it became my very first entry into PCB designing,
@@ -524,10 +528,6 @@
                             <span class="tag">Firmware</span>
                             <span class="tag">Soldering</span>
                         </div>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            Taking apart a Logitech mouse showed me how a production optical sensor works, and I used that knowledge to build a working HID device that can grow into a more useful custom input tool, such as an accessibility pointer.
-                        </p>
                     </div>
 
                     <div class="hardware__video-card">
@@ -559,16 +559,16 @@
 
             <div class="robotics__container container">
                 <article class="robotics__lead">
+                    <p class="project__outcome">
+                        <strong>Outcome:</strong>
+                        Battery telemetry and the battery management system show the pack's real-time state so the team can troubleshoot rover electrical issues on site.
+                    </p>
                     <p>
                         I am a former grant writer and a current senior electrical member on
                         Wisconsin Robotics, the UW Madison Mars rover team. The current work is
                         power, sensing, and firmware: boards that keep the Jetson and Raspberry Pi
                         alive, telemetry the rover can trust, and a battery switch that does not
                         force a reboot.
-                    </p>
-                    <p class="project__outcome">
-                        <strong>Outcome:</strong>
-                        Battery telemetry and the battery management system show the pack's real-time state so the team can troubleshoot rover electrical issues on site.
                     </p>
                 </article>
 
@@ -602,9 +602,13 @@
                             <figcaption>
                                 <span class="robotics__schematic-label">Connected module</span>
                                 <strong>Battery telemetry</strong>
+                                <p class="project__outcome">
+                                    <strong>Outcome:</strong>
+                                    This telemetry shows battery state in real time so the team can troubleshoot rover electrical issues on site.
+                                </p>
                                 This sheet sits with the logic PDB. An Arduino Pro Mini reads four
                                 ADC channels through 1k and 100nF filters so the rover can monitor
-                                battery related signals. Outcome: this telemetry shows battery state in real time so the team can troubleshoot rover electrical issues on site.
+                                battery related signals.
                             </figcaption>
                         </figure>
                     </div>
@@ -614,65 +618,65 @@
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-bolt"></i></div>
                         <h3>Logic power distribution board</h3>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            The logic PDB gives the rover a defined power path from the battery to the computers, which makes later sensing and board bring-up easier to reason about.
+                        </p>
                         <p>
                             I designed hierarchical Altium schematics for the rover’s logic PDB,
                             including the battery input, buck converter rails, module connectors,
                             and the telemetry sheet that plugs into that board.
                         </p>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            The logic PDB gives the rover a defined power path from the battery to the computers, which makes later sensing and board bring-up easier to reason about.
-                        </p>
                     </article>
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-tools"></i></div>
                         <h3>Jetson and Pi board assembly</h3>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            Assembling these boards taught me that reliable solder joints and clean signal paths are what keep the rover computers stable in the field.
+                        </p>
                         <p>
                             I assembled critical PCBs for the rover’s Jetson and Raspberry Pi
                             modules with SMT and through hole soldering, focusing on reliable
                             joints and signal integrity.
                         </p>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            Assembling these boards taught me that reliable solder joints and clean signal paths are what keep the rover computers stable in the field.
-                        </p>
                     </article>
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-wave-square"></i></div>
                         <h3>Methane sensor ADC firmware</h3>
-                        <p>
-                            I wrote embedded C firmware for an Arduino Pro Micro ADC path,
-                            including voltage scaling for a custom methane sensor.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             This firmware turns a custom methane sensor voltage into a scaled reading the rover can use for environmental sampling.
+                        </p>
+                        <p>
+                            I wrote embedded C firmware for an Arduino Pro Micro ADC path,
+                            including voltage scaling for a custom methane sensor.
                         </p>
                     </article>
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-car-battery"></i></div>
                         <h3>Dual battery management switch</h3>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            The dual-switch battery system lets the rover change packs without shutting down, so the Jetson stays on and the rover avoids reboot downtime.
+                        </p>
                         <p>
                             I am designing a MOSFET, IC, and MCU battery switch that moves
                             between packs based on state of charge without powering off the
                             Jetson, so the rover does not lose time rebooting.
                         </p>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            The dual-switch battery system lets the rover change packs without shutting down, so the Jetson stays on and the rover avoids reboot downtime.
-                        </p>
                     </article>
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-file-signature"></i></div>
                         <h3>Grant writing</h3>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            Grant writing funded hardware work and taught me how to explain technical needs clearly to departments and industry sponsors.
+                        </p>
                         <p>
                             I wrote grants to the engineering department, including the Knapp
                             Bequest grant, which offers up to 10000 dollars. I also worked on
                             sponsorship from companies including Plexus and Altium.
-                        </p>
-                        <p class="project__outcome">
-                            <strong>Outcome:</strong>
-                            Grant writing funded hardware work and taught me how to explain technical needs clearly to departments and industry sponsors.
                         </p>
                     </article>
                 </div>
@@ -698,39 +702,39 @@
                         <div class="software__icon"><i class="fas fa-headset"></i></div>
                         <h3>DoIT Advanced Phone Agent</h3>
                         <span class="software__meta">UW Madison, July 2026 to Present</span>
-                        <p>
-                            Technical support for enterprise apps, Duo MFA, WiscVPN, ClearPass,
-                            Microsoft 365, and WiscIT incident handling.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             This role built practical skill in identity, VPN, and incident handling for campus systems used every day.
+                        </p>
+                        <p>
+                            Technical support for enterprise apps, Duo MFA, WiscVPN, ClearPass,
+                            Microsoft 365, and WiscIT incident handling.
                         </p>
                     </article>
                     <article class="software__card">
                         <div class="software__icon"><i class="fas fa-database"></i></div>
                         <h3>Findr AI internship</h3>
                         <span class="software__meta">Madrid, June 2025 to August 2025</span>
-                        <p>
-                            PostgreSQL and Supabase work, database webhooks, Edge Functions, REST
-                            APIs, and two production dashboard features in Deno.js and Qwik.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             The internship shipped production dashboard features on a live PostgreSQL and Supabase stack.
+                        </p>
+                        <p>
+                            PostgreSQL and Supabase work, database webhooks, Edge Functions, REST
+                            APIs, and two production dashboard features in Deno.js and Qwik.
                         </p>
                     </article>
                     <article class="software__card">
                         <div class="software__icon"><i class="fas fa-project-diagram"></i></div>
                         <h3>CS400 data structures</h3>
                         <span class="software__meta">Java and JavaFX</span>
-                        <p>
-                            Binary search trees, red black trees, modular Java applications, and
-                            JavaFX interfaces with testing and debugging.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             This coursework built the habit of choosing the right data structure and proving it with tests.
+                        </p>
+                        <p>
+                            Binary search trees, red black trees, modular Java applications, and
+                            JavaFX interfaces with testing and debugging.
                         </p>
                     </article>
                 </div>
@@ -922,13 +926,13 @@
                     </div>
                     <div class="project__content">
                         <h3 class="project__title">ECE 315 Smart Business Card</h3>
-                        <p class="project__description">
-                            Custom PCB business card with capacitive touch pads, a XIAO-2350 MCU,
-                            and RGB LEDs. Designed from schematic through firmware.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             This project deepened my PCB design work around copper polygons, board layers, and orthogonal routing, which keeps traces cleaner and easier to manufacture.
+                        </p>
+                        <p class="project__description">
+                            Custom PCB business card with capacitive touch pads, a XIAO-2350 MCU,
+                            and RGB LEDs. Designed from schematic through firmware.
                         </p>
                         <div class="project__tags">
                             <span class="tag">PCB</span>
@@ -949,13 +953,13 @@
                     </div>
                     <div class="project__content">
                         <h3 class="project__title">Autonomous Maze Solving Robot</h3>
-                        <p class="project__description">
-                            ECE 551 SystemVerilog robot with FSM controllers, SPI sensors, UART
-                            Bluetooth, and a PID heading controller. Synthesized to 363 MHz.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             The same sensing and heading-control ideas apply to floor-mapping robots that detect obstacles and change direction to keep covering a space.
+                        </p>
+                        <p class="project__description">
+                            ECE 551 SystemVerilog robot with FSM controllers, SPI sensors, UART
+                            Bluetooth, and a PID heading controller. Synthesized to 363 MHz.
                         </p>
                         <div class="project__tags">
                             <span class="tag">SystemVerilog</span>
@@ -975,13 +979,13 @@
                     </div>
                     <div class="project__content">
                         <h3 class="project__title">RISC-V Processor Design</h3>
-                        <p class="project__description">
-                            ECE 552 five stage pipelined RISC-V core with hazard detection,
-                            forwarding, caching, and prefetching. CPI 1.23, Fmax 28.52 MHz.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             Building this pipelined RISC-V core showed how hazard handling, caching, and prefetching turn architecture choices into measurable processor performance.
+                        </p>
+                        <p class="project__description">
+                            ECE 552 five stage pipelined RISC-V core with hazard detection,
+                            forwarding, caching, and prefetching. CPI 1.23, Fmax 28.52 MHz.
                         </p>
                         <div class="project__tags">
                             <span class="tag">RISC-V</span>
@@ -1001,13 +1005,13 @@
                     </div>
                     <div class="project__content">
                         <h3 class="project__title">StarkHacks Ear Audio Teleprompter</h3>
-                        <p class="project__description">
-                            Hardware hackathon build that reads speech volume and confidence,
-                            then coaches the speaker through an LCD, LEDs, and an earpiece.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             I built this teleprompter to help speakers manage nerves and practice public speaking with discreet audio cues, so they can stay with their message without the fear of losing a line.
+                        </p>
+                        <p class="project__description">
+                            Hardware hackathon build that reads speech volume and confidence,
+                            then coaches the speaker through an LCD, LEDs, and an earpiece.
                         </p>
                         <div class="project__tags">
                             <span class="tag">ESP32</span>
@@ -1027,13 +1031,13 @@
                     </div>
                     <div class="project__content">
                         <h3 class="project__title">Custom Protoboard Mouse</h3>
-                        <p class="project__description">
-                            First hardware build: an ESP32-S3, PMW3610 optical sensor, and two
-                            switches on a protoboard, acting as a USB mouse.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             Taking apart a Logitech mouse showed me how a production optical sensor works, and I used that knowledge to build a working HID device that can grow into a more useful custom input tool, such as an accessibility pointer.
+                        </p>
+                        <p class="project__description">
+                            First hardware build: an ESP32-S3, PMW3610 optical sensor, and two
+                            switches on a protoboard, acting as a USB mouse.
                         </p>
                         <div class="project__tags">
                             <span class="tag">ESP32-S3</span>
@@ -1052,13 +1056,13 @@
                     </div>
                     <div class="project__content">
                         <h3 class="project__title">FreeRTOS Embedded Card Game</h3>
-                        <p class="project__description">
-                            ECE 353 real time firmware on PSoC 6: concurrent tasks, I2C/SPI,
-                            EEPROM state persistence, and button debouncing.
-                        </p>
                         <p class="project__outcome">
                             <strong>Outcome:</strong>
                             The FreeRTOS card game showed how concurrent tasks, I2C and SPI, and saved state keep an embedded device responsive under real-time constraints.
+                        </p>
+                        <p class="project__description">
+                            ECE 353 real time firmware on PSoC 6: concurrent tasks, I2C/SPI,
+                            EEPROM state persistence, and button debouncing.
                         </p>
                         <div class="project__tags">
                             <span class="tag">FreeRTOS</span>
