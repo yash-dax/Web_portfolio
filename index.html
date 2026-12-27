@@ -117,7 +117,7 @@
                         <h3 class="about__title">What makes me where I am today</h3>
                         <p class="about__description">
                             I am a Computer Engineering student at UW Madison. I started off my journey in college thinking that coding was all I could do. But that was until I explored different clubs and joined Wisconsin Robotics. From that day on, the entire narrative changed and I started learning about fine tuning motors, wiring the rover using Anderson, Molex, and ferrule connectors. Eventually, I entered the realm of PCB design, where I learned how to use Altium and started working on different projects, including battery telemetry and a dual switch battery management system.
-                            Further ahead, from an undeclared freshman, I went on to declare Computer Engineering as my major in my sophomore year and took many fun classes, including ECE 315, ECE 353, ECE 552, and ECE 551, which taught me so much about hardware design and embedded systems and piqued my interest for building and innovating constantly, in order to find what can possibly make an existing prototype even better. I am excited to see what's in store for me, and I hope you enjoy browsing through my projects and learning about my journey.
+                            Further ahead, from an undeclared freshman, I went on to declare Computer Engineering as my major in my sophomore year and took many fun classes, including Introductory Microprocessor Laboratory (ECE 315), Introduction to Microprocessor Systems (ECE 353), Digital System Design and Synthesis (ECE 551), and Introduction to Computer Architecture (ECE 552), which taught me so much about hardware design and embedded systems and piqued my interest for building and innovating constantly, in order to find what can possibly make an existing prototype even better. I am excited to see what's in store for me, and I hope you enjoy browsing through my projects and learning about my journey.
                         </p>
 
                         <div class="about__stats">
@@ -179,6 +179,16 @@
                                 </div>
                                 <div class="skill__bar">
                                     <div class="skill__percentage" style="width: 80%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill">
+                                <div class="skill__header">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>NumPy / SciPy / Matplotlib / PySerial</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__percentage" style="width: 82%"></div>
                                 </div>
                             </div>
                         </div>
@@ -247,6 +257,10 @@
                             <span class="tag">Firmware</span>
                             <span class="tag">Simon Game</span>
                         </div>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            This project deepened my PCB design work around copper polygons, board layers, and orthogonal routing, which keeps traces cleaner and easier to manufacture.
+                        </p>
                     </div>
 
                     <div class="hardware__video-card">
@@ -318,6 +332,10 @@
                                 <i class="fab fa-github"></i> GitHub
                             </a>
                         </div>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            The same sensing and heading-control ideas apply to floor-mapping robots that detect obstacles and change direction to keep covering a space.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -373,6 +391,10 @@
                                 <i class="fab fa-github"></i> GitHub
                             </a>
                         </div>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            Building this pipelined RISC-V core showed how hazard handling, caching, and prefetching turn architecture choices into measurable processor performance.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -428,6 +450,10 @@
                                 <i class="fab fa-github"></i> GitHub
                             </a>
                         </div>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            I built this teleprompter to help speakers manage nerves and practice public speaking with discreet audio cues, so they can stay with their message without the fear of losing a line.
+                        </p>
                     </div>
 
                     <div class="hardware__gallery-card">
@@ -498,6 +524,10 @@
                             <span class="tag">Firmware</span>
                             <span class="tag">Soldering</span>
                         </div>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            Taking apart a Logitech mouse showed me how a production optical sensor works, and I used that knowledge to build a working HID device that can grow into a more useful custom input tool, such as an accessibility pointer.
+                        </p>
                     </div>
 
                     <div class="hardware__video-card">
@@ -536,6 +566,10 @@
                         alive, telemetry the rover can trust, and a battery switch that does not
                         force a reboot.
                     </p>
+                    <p class="project__outcome">
+                        <strong>Outcome:</strong>
+                        Battery telemetry and the battery management system show the pack's real-time state so the team can troubleshoot rover electrical issues on site.
+                    </p>
                 </article>
 
                 <div class="robotics__schematics">
@@ -570,7 +604,7 @@
                                 <strong>Battery telemetry</strong>
                                 This sheet sits with the logic PDB. An Arduino Pro Mini reads four
                                 ADC channels through 1k and 100nF filters so the rover can monitor
-                                battery related signals.
+                                battery related signals. Outcome: this telemetry shows battery state in real time so the team can troubleshoot rover electrical issues on site.
                             </figcaption>
                         </figure>
                     </div>
@@ -585,6 +619,10 @@
                             including the battery input, buck converter rails, module connectors,
                             and the telemetry sheet that plugs into that board.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            The logic PDB gives the rover a defined power path from the battery to the computers, which makes later sensing and board bring-up easier to reason about.
+                        </p>
                     </article>
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-tools"></i></div>
@@ -594,6 +632,10 @@
                             modules with SMT and through hole soldering, focusing on reliable
                             joints and signal integrity.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            Assembling these boards taught me that reliable solder joints and clean signal paths are what keep the rover computers stable in the field.
+                        </p>
                     </article>
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-wave-square"></i></div>
@@ -601,6 +643,10 @@
                         <p>
                             I wrote embedded C firmware for an Arduino Pro Micro ADC path,
                             including voltage scaling for a custom methane sensor.
+                        </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            This firmware turns a custom methane sensor voltage into a scaled reading the rover can use for environmental sampling.
                         </p>
                     </article>
                     <article class="robotics__card">
@@ -611,6 +657,10 @@
                             between packs based on state of charge without powering off the
                             Jetson, so the rover does not lose time rebooting.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            The dual-switch battery system lets the rover change packs without shutting down, so the Jetson stays on and the rover avoids reboot downtime.
+                        </p>
                     </article>
                     <article class="robotics__card">
                         <div class="robotics__icon"><i class="fas fa-file-signature"></i></div>
@@ -619,6 +669,10 @@
                             I wrote grants to the engineering department, including the Knapp
                             Bequest grant, which offers up to 10000 dollars. I also worked on
                             sponsorship from companies including Plexus and Altium.
+                        </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            Grant writing funded hardware work and taught me how to explain technical needs clearly to departments and industry sponsors.
                         </p>
                     </article>
                 </div>
@@ -648,6 +702,10 @@
                             Technical support for enterprise apps, Duo MFA, WiscVPN, ClearPass,
                             Microsoft 365, and WiscIT incident handling.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            This role built practical skill in identity, VPN, and incident handling for campus systems used every day.
+                        </p>
                     </article>
                     <article class="software__card">
                         <div class="software__icon"><i class="fas fa-database"></i></div>
@@ -657,6 +715,10 @@
                             PostgreSQL and Supabase work, database webhooks, Edge Functions, REST
                             APIs, and two production dashboard features in Deno.js and Qwik.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            The internship shipped production dashboard features on a live PostgreSQL and Supabase stack.
+                        </p>
                     </article>
                     <article class="software__card">
                         <div class="software__icon"><i class="fas fa-project-diagram"></i></div>
@@ -665,6 +727,10 @@
                         <p>
                             Binary search trees, red black trees, modular Java applications, and
                             JavaFX interfaces with testing and debugging.
+                        </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            This coursework built the habit of choosing the right data structure and proving it with tests.
                         </p>
                     </article>
                 </div>
@@ -749,13 +815,8 @@
                                     <span class="resume__organization">UW Madison, Madison, WI</span>
                                     <span class="resume__date">Spring 2025 and Spring 2026</span>
                                     <p class="resume__description">
-                                        Mentored undergraduate students in digital logic, Boolean
-                                        algebra, computer organization, LC-3 architecture, and
-                                        assembly language programming. Assisted students in debugging
-                                        code, understanding complex technical concepts, and developing
-                                        problem-solving strategies. Broke down challenging topics into
-                                        clear explanations while strengthening technical communication,
-                                        leadership, and interpersonal skills.
+                                        Mentored undergraduates in digital logic, LC-3 architecture,
+                                        and assembly, and helped them debug code and explain ideas clearly.
                                     </p>
                                 </div>
                             </div>
@@ -789,6 +850,10 @@
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
+                                <span>Oscilloscope and multimeter for board bring-up and debugging</span>
+                            </div>
+                            <div class="cert__item">
+                                <i class="fas fa-check-circle"></i>
                                 <span>SystemVerilog, Verilog, Quartus, FreeRTOS, STM32, PSoC 6</span>
                             </div>
                             <div class="cert__item">
@@ -797,7 +862,19 @@
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
-                                <span>SQL, Supabase, Git, Bash, PowerShell</span>
+                                <span>NumPy, SciPy, Matplotlib, and PySerial</span>
+                            </div>
+                            <div class="cert__item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>SQL, relational databases, Supabase, Git, Bash, PowerShell</span>
+                            </div>
+                            <div class="cert__item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Identity, MFA, VPN, and access control from DoIT support</span>
+                            </div>
+                            <div class="cert__item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Codex, Grok Build, and Claude Code for prompting and giving context</span>
                             </div>
                         </div>
                     </div>
@@ -849,6 +926,10 @@
                             Custom PCB business card with capacitive touch pads, a XIAO-2350 MCU,
                             and RGB LEDs. Designed from schematic through firmware.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            This project deepened my PCB design work around copper polygons, board layers, and orthogonal routing, which keeps traces cleaner and easier to manufacture.
+                        </p>
                         <div class="project__tags">
                             <span class="tag">PCB</span>
                             <span class="tag">Altium</span>
@@ -872,6 +953,10 @@
                             ECE 551 SystemVerilog robot with FSM controllers, SPI sensors, UART
                             Bluetooth, and a PID heading controller. Synthesized to 363 MHz.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            The same sensing and heading-control ideas apply to floor-mapping robots that detect obstacles and change direction to keep covering a space.
+                        </p>
                         <div class="project__tags">
                             <span class="tag">SystemVerilog</span>
                             <span class="tag">FPGA</span>
@@ -893,6 +978,10 @@
                         <p class="project__description">
                             ECE 552 five stage pipelined RISC-V core with hazard detection,
                             forwarding, caching, and prefetching. CPI 1.23, Fmax 28.52 MHz.
+                        </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            Building this pipelined RISC-V core showed how hazard handling, caching, and prefetching turn architecture choices into measurable processor performance.
                         </p>
                         <div class="project__tags">
                             <span class="tag">RISC-V</span>
@@ -916,6 +1005,10 @@
                             Hardware hackathon build that reads speech volume and confidence,
                             then coaches the speaker through an LCD, LEDs, and an earpiece.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            I built this teleprompter to help speakers manage nerves and practice public speaking with discreet audio cues, so they can stay with their message without the fear of losing a line.
+                        </p>
                         <div class="project__tags">
                             <span class="tag">ESP32</span>
                             <span class="tag">Audio</span>
@@ -938,6 +1031,10 @@
                             First hardware build: an ESP32-S3, PMW3610 optical sensor, and two
                             switches on a protoboard, acting as a USB mouse.
                         </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            Taking apart a Logitech mouse showed me how a production optical sensor works, and I used that knowledge to build a working HID device that can grow into a more useful custom input tool, such as an accessibility pointer.
+                        </p>
                         <div class="project__tags">
                             <span class="tag">ESP32-S3</span>
                             <span class="tag">PMW3610</span>
@@ -958,6 +1055,10 @@
                         <p class="project__description">
                             ECE 353 real time firmware on PSoC 6: concurrent tasks, I2C/SPI,
                             EEPROM state persistence, and button debouncing.
+                        </p>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            The FreeRTOS card game showed how concurrent tasks, I2C and SPI, and saved state keep an embedded device responsive under real-time constraints.
                         </p>
                         <div class="project__tags">
                             <span class="tag">FreeRTOS</span>
@@ -999,12 +1100,11 @@
 
                 <div class="hobby__card">
                     <div class="hobby__icon">
-                        <i class="fas fa-tools"></i>
+                        <i class="fas fa-dice"></i>
                     </div>
-                    <h3 class="hobby__title">Hardware nights</h3>
+                    <h3 class="hobby__title">Playing cards and board games</h3>
                     <p class="hobby__description">
-                        Lab time, rover builds, and the satisfaction of a board that finally does
-                        what the schematic promised.
+                        Poker, Joker, Solitaire, Catan, and Life, and finding different ways to win.
                     </p>
                 </div>
             </div>
