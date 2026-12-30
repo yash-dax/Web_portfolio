@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/styles.css?v=c-firmware">
+    <link rel="stylesheet" href="css/styles.css?v=house-generator">
 </head>
 <body>
     <header class="header" id="header">
@@ -686,14 +686,15 @@
         <section class="software section" id="software">
             <div class="section__header">
                 <h2 class="section__title">Software</h2>
-                <span class="section__subtitle">Internships, support work, and software coursework</span>
+                <span class="section__subtitle">Internships, support work, AI-assisted builds, and software coursework</span>
             </div>
 
             <div class="software__container container">
                 <article class="software__lead">
                     <p>
                         I also build and support software. That includes help desk support at
-                        UW Madison DoIT, the internship at Findr AI as a web application developer, and data structures coursework.
+                        UW Madison DoIT, the internship at Findr AI as a web application developer,
+                        data structures coursework, and an AI-assisted 3D house generator built with DeepSpace.
                     </p>
                 </article>
 
@@ -741,6 +742,85 @@
             </div>
         </section>
 
+        <section class="hardware section" id="house-generator">
+            <div class="section__header">
+                <h2 class="section__title">DeepSpace 3D House Generator</h2>
+                <span class="section__subtitle">An AI-assisted widget that turns prompts into a floor plan you can walk through</span>
+            </div>
+
+            <div class="hardware__container container">
+                <div class="hardware__intro">
+                    <p class="project__outcome">
+                        <strong>Outcome:</strong>
+                        This 3D house generator can grow into a tool that uses an API for real-time real estate data, so buyers can match actual listings to the floors, rooms, bathrooms, and floor area they want within their price range.
+                    </p>
+                    <p>
+                        With DeepSpace AI, I built a 3D house generator by prompting widgets onto a
+                        canvas. A user enters the number of floors, total area in square feet, and
+                        how many bedrooms, bathrooms, and kitchens they want. The widget then
+                        generates a floor plan and a 3D view of that house.
+                    </p>
+                </div>
+
+                <div class="hardware__feature">
+                    <div class="hardware__copy">
+                        <h3>How the generator works</h3>
+                        <ol class="hardware__steps">
+                            <li>
+                                <strong>The idea starts as a prompt.</strong>
+                                DeepSpace AI creates widgets from a project idea, so the house
+                                generator was built by describing what the tool should do.
+                            </li>
+                            <li>
+                                <strong>The user sets the house they want.</strong>
+                                Floors, total area in square feet, bedrooms, bathrooms, and kitchens
+                                go in on the left, with typical ranges such as 800 to 3000 square feet.
+                            </li>
+                            <li>
+                                <strong>The widget generates the floor plan.</strong>
+                                Generate Floor Plan lays out rooms with square footage, including
+                                living space, kitchens, bedrooms, baths, and a corridor.
+                            </li>
+                            <li>
+                                <strong>The house can be explored in 3D.</strong>
+                                Drag to orbit, scroll to zoom, and right-click to pan. Furniture can
+                                be toggled, and a room breakdown lists each space and its area.
+                            </li>
+                        </ol>
+                        <div class="project__tags">
+                            <span class="tag">DeepSpace AI</span>
+                            <span class="tag">Prompted widgets</span>
+                            <span class="tag">3D floor plan</span>
+                            <span class="tag">Real estate</span>
+                        </div>
+                        <div class="project__links course__links">
+                            <a href="https://github.com/DeepSpaceUsersTest/DeepSpace-user_38AMhLxeAkz6Cqn2Dp006JZoTrW" target="_blank" rel="noopener noreferrer" class="project__link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hardware__video-card">
+                        <h3>Watch the demo</h3>
+                        <p class="hardware__video-note">
+                            A 2000 square foot, one floor layout with 4 bedrooms, 3 bathrooms, and
+                            2 kitchens, shown as a 3D floor plan with room sizes.
+                        </p>
+                        <div class="video-frame">
+                            <video id="house-generator-demo" controls playsinline preload="metadata" poster="assets/images/house-generator-poster.jpg">
+                                <source src="assets/videos/deepspace-house-generator.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-placeholder">
+                                <i class="fas fa-play-circle"></i>
+                                <h4>Demo video coming soon</h4>
+                                <p>The walkthrough of the 3D house generator will live here.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="resume section" id="resume">
             <div class="section__header">
                 <h2 class="section__title">Resume</h2>
@@ -765,8 +845,8 @@
                                     <span class="resume__date">Expected May 2028, GPA 3.679</span>
                                     <p class="resume__description">
                                         Dean's Honors List: Fall 2024, Spring 2025, Fall 2025, Spring 2026.
-                                        Coursework includes ECE 230, ECE 551, ECE 354, ECE 203, ECE 552,
-                                        and ECE 353.
+                                        Coursework includes ECE 230, ECE 270, ECE 551, ECE 354, ECE 203,
+                                        ECE 552, ECE 353, CS 300, and CS 400.
                                     </p>
                                 </div>
                             </div>
@@ -858,7 +938,7 @@
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
-                                <span>SystemVerilog, Verilog, Quartus, FreeRTOS, STM32, PSoC 6</span>
+                                <span>SystemVerilog, Verilog, Quartus, FreeRTOS, STM32, PSoC 6, Arduino, ESP32</span>
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
@@ -870,7 +950,7 @@
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
-                                <span>SQL, relational databases, Supabase, Git, Bash, PowerShell</span>
+                                <span>SQL, PostgreSQL, Supabase, REST APIs, Git, Bash, PowerShell, Linux</span>
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
@@ -878,7 +958,7 @@
                             </div>
                             <div class="cert__item">
                                 <i class="fas fa-check-circle"></i>
-                                <span>Codex, Grok Build, and Claude Code for prompting and giving context</span>
+                                <span>Codex, Grok Build, Claude Code, and DeepSpace AI for prompting and giving context</span>
                             </div>
                         </div>
                     </div>
@@ -889,10 +969,10 @@
                         <h4>Hardware Resume</h4>
                         <p>Robotics, PCB design, FPGA, and embedded C firmware</p>
                         <div class="download__actions">
-                            <a href="assets/Yash_Datar_Hardware_Resume.pdf" class="resume__btn resume__btn--view" target="_blank" rel="noopener noreferrer">
+                            <a href="assets/Yash_Datar_Hardware_focused_resume.pdf" class="resume__btn resume__btn--view" target="_blank" rel="noopener noreferrer">
                                 View PDF
                             </a>
-                            <a href="assets/Yash_Datar_Hardware_Resume.pdf" class="resume__btn resume__btn--download" download="Yash_Datar_Hardware_Resume.pdf">
+                            <a href="assets/Yash_Datar_Hardware_focused_resume.pdf" class="resume__btn resume__btn--download" download="Yash_Datar_Hardware_focused_resume.pdf">
                                 Download
                             </a>
                         </div>
@@ -901,10 +981,10 @@
                         <h4>Software Resume</h4>
                         <p>DoIT support, Findr AI, and software coursework</p>
                         <div class="download__actions">
-                            <a href="assets/Yash_Datar_Software_Resume.pdf" class="resume__btn resume__btn--view" target="_blank" rel="noopener noreferrer">
+                            <a href="assets/Yash_Datar_Software_focused_resume.pdf" class="resume__btn resume__btn--view" target="_blank" rel="noopener noreferrer">
                                 View PDF
                             </a>
-                            <a href="assets/Yash_Datar_Software_Resume.pdf" class="resume__btn resume__btn--download" download="Yash_Datar_Software_Resume.pdf">
+                            <a href="assets/Yash_Datar_Software_focused_resume.pdf" class="resume__btn resume__btn--download" download="Yash_Datar_Software_focused_resume.pdf">
                                 Download
                             </a>
                         </div>
@@ -1046,6 +1126,32 @@
                         </div>
                         <div class="project__links">
                             <a href="#custom-mouse" class="project__link">Project details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project__card">
+                    <div class="project__img">
+                        <img src="assets/images/house-generator-poster.jpg" alt="DeepSpace 3D house generator showing a 2000 square foot floor plan with labeled rooms">
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">DeepSpace 3D House Generator</h3>
+                        <p class="project__outcome">
+                            <strong>Outcome:</strong>
+                            This 3D house generator can grow into a tool that uses an API for real-time real estate data, so buyers can match actual listings to the floors, rooms, bathrooms, and floor area they want within their price range.
+                        </p>
+                        <p class="project__description">
+                            AI-assisted DeepSpace widget that takes floors, square footage, bedrooms,
+                            bathrooms, and kitchens, then generates a 3D floor plan.
+                        </p>
+                        <div class="project__tags">
+                            <span class="tag">DeepSpace AI</span>
+                            <span class="tag">3D</span>
+                            <span class="tag">Prompts</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="#house-generator" class="project__link">Project details</a>
+                            <a href="https://github.com/DeepSpaceUsersTest/DeepSpace-user_38AMhLxeAkz6Cqn2Dp006JZoTrW" target="_blank" rel="noopener noreferrer" class="project__link">GitHub</a>
                         </div>
                     </div>
                 </div>
