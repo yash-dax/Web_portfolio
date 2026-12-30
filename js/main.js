@@ -39,18 +39,6 @@ function scrollHeader() {
 }
 window.addEventListener('scroll', scrollHeader);
 
-/*==================== SHOW SCROLL UP ====================*/
-function scrollUp() {
-    const scrollUp = document.getElementById('scroll-top');
-    // When the scroll is higher than 350 viewport height, add the show-scroll class
-    if (this.scrollY >= 350) {
-        scrollUp.classList.add('show-scroll');
-    } else {
-        scrollUp.classList.remove('show-scroll');
-    }
-}
-window.addEventListener('scroll', scrollUp);
-
 /*==================== SCROLL SECTIONS ACTIVE LINK ====================*/
 const sections = document.querySelectorAll('section[id]');
 
@@ -458,7 +446,6 @@ function debounce(func, wait = 10, immediate = true) {
 // Apply debounce to scroll events
 window.addEventListener('scroll', debounce(() => {
     scrollHeader();
-    scrollUp();
     scrollActive();
 }, 10));
 
